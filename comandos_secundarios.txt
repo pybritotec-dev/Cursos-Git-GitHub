@@ -1,1 +1,4 @@
 esse arquivos contem informações adicionais para git
+
+- primeiro comando
+- secundo comando
