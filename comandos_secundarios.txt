@@ -2,3 +2,7 @@ esse arquivos contem informações adicionais para git
 
 - primeiro comando
 - secundo comando
+
+
+# Comandos mais genéricos
+- comandos estranhos
