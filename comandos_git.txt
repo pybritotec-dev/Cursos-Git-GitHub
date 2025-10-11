@@ -3,3 +3,5 @@ git status -> mostra o status do trabalho
 git add nome_arquivo -> adicionar arquivo para ser commitado
 git commit -m "msg" -> faz commit do que estava para ser commitado
 git log -> mostra todo so históricos de commit
+
+incluindo mais coisas
